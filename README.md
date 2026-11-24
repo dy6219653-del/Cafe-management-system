@@ -1,2 +1,2 @@
 # Cafe-management-system
-Cafe management sys
+A simple Cafe Billing System that calculates the total bill of purchased food and beverages.
